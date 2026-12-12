@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Відгуки | Роман</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <img class="cup" src="images/cup.svg" alt="Чашка кави">
+    <a class="logo" href="index.html">Роман</a>
+    <nav class="nav">
+      <a href="about.html">Про нас</a>
+      <a href="menu.html">Меню</a>
+      <a href="reviews.html" class="active">Відгуки</a>
+      <a href="cart.html">Кошик <span class="badge">0</span></a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <h1 class="title">Відгуки</h1>
+    <form class="form" id="review-form">
+      <input name="author" placeholder="Ваше ім'я" maxlength="40" required>
+      <select name="rating" aria-label="Оцінка">
+        <option value="5">★★★★★ Чудово</option>
+        <option value="4">★★★★ Добре</option>
+        <option value="3">★★★ Нормально</option>
+        <option value="2">★★ Так собі</option>
+        <option value="1">★ Погано</option>
+      </select>
+      <textarea name="text" rows="4" placeholder="Ваш відгук" maxlength="500" required></textarea>
+      <button class="btn" type="submit">Залишити відгук</button>
+    </form>
+    <div class="grid" id="reviews">
+      <article class="card"><div class="stars">★★★★★</div><h3>Приклад відгуку</h3><p>Тут з'являтимуться відгуки гостей.</p></article>
+    </div>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
