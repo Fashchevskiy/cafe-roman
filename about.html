@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Про нас | Роман</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <img class="cup" src="images/cup.svg" alt="Чашка кави">
+    <a class="logo" href="index.html">Роман</a>
+    <nav class="nav">
+      <a href="about.html" class="active">Про нас</a>
+      <a href="menu.html">Меню</a>
+      <a href="reviews.html">Відгуки</a>
+      <a href="favorites.html">Вподобане <span class="fav-count">0</span></a>
+      <a href="cart.html">Кошик <span class="badge">0</span></a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <h1 class="title">Про нас</h1>
+    <p class="intro">«Роман» — затишне кафе, де кожна чашка має свою історію. Ми варимо каву зі свіжообсмажених зерен, печемо десерти зранку та нікуди вас не поспішаємо.</p>
+    <div class="tabs" data-tabs="about">
+      <button class="tab active" data-tab="coffee">Кава</button>
+      <button class="tab" data-tab="bakery">Випічка</button>
+      <button class="tab" data-tab="comfort">Затишок</button>
+    </div>
+    <div class="panels">
+      <p class="panel" data-panel="coffee">Зерна купуємо невеликими партіями й мелемо перед кожною чашкою.</p>
+      <p class="panel" data-panel="bakery" hidden>Круасани, чизкейки та булочки з корицею печемо щоранку.</p>
+      <p class="panel" data-panel="comfort" hidden>М'які крісла, тепле світло, Wi-Fi та книжкова поличка.</p>
+    </div>
+    <div class="hours">
+      <h2>Коли нас відвідати</h2>
+      <p>Щодня з 08:00 до 21:00<br>вул. Прикладна, 1 (замініть на свою)</p>
+      <p class="status" id="status"></p>
+    </div>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

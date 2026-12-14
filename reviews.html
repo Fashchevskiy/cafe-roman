@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Відгуки | Роман</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <img class="cup" src="images/cup.svg" alt="Чашка кави">
+    <a class="logo" href="index.html">Роман</a>
+    <nav class="nav">
+      <a href="about.html">Про нас</a>
+      <a href="menu.html">Меню</a>
+      <a href="reviews.html" class="active">Відгуки</a>
+      <a href="favorites.html">Вподобане <span class="fav-count">0</span></a>
+      <a href="cart.html">Кошик <span class="badge">0</span></a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <h1 class="title">Відгуки</h1>
+    <form class="form" id="review-form">
+      <input name="author" placeholder="Ваше ім'я" maxlength="40" required>
+      <fieldset class="rating">
+        <legend>Ваша оцінка</legend>
+        <input type="radio" name="rating" id="s5" value="5" checked><label for="s5" title="5 з 5">★</label>
+        <input type="radio" name="rating" id="s4" value="4"><label for="s4" title="4 з 5">★</label>
+        <input type="radio" name="rating" id="s3" value="3"><label for="s3" title="3 з 5">★</label>
+        <input type="radio" name="rating" id="s2" value="2"><label for="s2" title="2 з 5">★</label>
+        <input type="radio" name="rating" id="s1" value="1"><label for="s1" title="1 з 5">★</label>
+      </fieldset>
+      <textarea name="text" rows="4" placeholder="Ваш відгук" maxlength="500" required></textarea>
+      <small class="counter" id="counter">0 / 500</small>
+      <button class="btn" type="submit">Залишити відгук</button>
+    </form>
+    <div class="grid" id="reviews">
+      <article class="card"><div class="stars">★★★★★</div><h3>Приклад відгуку</h3><p>Тут з'являтимуться відгуки гостей.</p></article>
+    </div>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Меню | Роман</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <img class="cup" src="images/cup.svg" alt="Чашка кави">
+    <a class="logo" href="index.html">Роман</a>
+    <nav class="nav">
+      <a href="about.html">Про нас</a>
+      <a href="menu.html" class="active">Меню</a>
+      <a href="reviews.html">Відгуки</a>
+      <a href="favorites.html">Вподобане <span class="fav-count">0</span></a>
+      <a href="cart.html">Кошик <span class="badge">0</span></a>
+    </nav>
+  </header>
+
+  <main class="page">
+    <h1 class="title">Меню</h1>
+    <input class="search" id="search" type="search" placeholder="Пошук у меню" aria-label="Пошук у меню">
+    <div class="catbar">
+      <button class="tab active" data-show="all">Усе</button>
+      <button class="tab" data-show="Кава">Кава</button>
+      <button class="tab" data-show="Напої">Напої</button>
+      <button class="tab" data-show="Десерти">Десерти</button>
+    </div>
+    <div class="dishes" id="menu-grid"></div>
+    <dialog id="dish-dialog"></dialog>
+  </main>
+
+  <script src="js/script.js"></script>
+  <script src="js/menu.js"></script>
+</body>
+</html>
