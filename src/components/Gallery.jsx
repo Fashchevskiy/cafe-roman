@@ -6,8 +6,6 @@ import SectionTitle from './SectionTitle.jsx'
 import { gallery } from '../data/gallery.js'
 import { imgSrc } from '../lib/img.js'
 
-const ratios = ['aspect-[4/5]', 'aspect-square', 'aspect-square', 'aspect-[4/5]', 'aspect-[4/5]', 'aspect-square']
-
 function Lightbox({ index, onClose, onStep }) {
   const item = gallery[index]
 
@@ -108,16 +106,16 @@ export default function Gallery() {
     <section className="mx-auto max-w-7xl px-6 py-28">
       <SectionTitle kicker="Галерея">Затишок у кадрі</SectionTitle>
 
-      <div className="mt-14 columns-2 gap-5 lg:columns-3">
+      <div className="mt-14 grid grid-cols-2 gap-x-4 gap-y-8 sm:gap-x-6 lg:grid-cols-3">
         {gallery.map((g, i) => (
-          <Reveal key={g.name} delay={(i % 3) * 0.08} className="mb-8 break-inside-avoid">
+          <Reveal key={g.name} delay={(i % 3) * 0.08}>
             <button
               type="button"
               onClick={() => setIndex(i)}
               aria-label={`Відкрити фото: ${g.caption}`}
               className="block w-full text-left"
             >
-              <Frame name={g.name} alt={g.caption} ratio={ratios[i % ratios.length]} />
+              <Frame name={g.name} alt={g.caption} ratio="aspect-[4/5]" />
               <p className="mt-4 text-center text-xs font-semibold uppercase tracking-[0.25em] text-cream/60">
                 {g.caption}
               </p>

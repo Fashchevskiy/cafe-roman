@@ -137,7 +137,7 @@ export default function Header() {
             exit={{ opacity: 0 }}
             transition={{ duration: 0.3 }}
             data-lenis-prevent
-            className="fixed inset-0 z-30 flex flex-col justify-center gap-3 bg-ink/95 px-8 backdrop-blur-2xl md:hidden"
+                        className="fixed inset-0 z-[39] flex flex-col justify-center gap-3 bg-ink/95 px-8 backdrop-blur-2xl md:hidden"
           >
             {[{ to: '/', label: 'Головна' }, ...links].map((l, i) => (
               <motion.div
