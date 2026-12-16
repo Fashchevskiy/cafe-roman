@@ -45,7 +45,7 @@ export default function DishArt({ item, className = '' }) {
       )}
       {!broken && (
         <img
-          src={`/images/menu/${item.id}.webp`}
+            src={`${import.meta.env.BASE_URL}images/menu/${item.id}.webp`}
           alt={item.name}
           loading="lazy"
           onLoad={() => setLoaded(true)}
