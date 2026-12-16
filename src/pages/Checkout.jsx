@@ -326,7 +326,6 @@ export default function Checkout() {
               onChange={set('comment')}
               maxLength={200}
               rows={3}
-            
               className={`${inputClass(false)} resize-none`}
             />
             <p className="mt-1 text-right text-xs text-cream/35">{form.comment.length}/200</p>
@@ -342,6 +341,11 @@ export default function Checkout() {
               <>Підтвердити · {formatPrice(total)}</>
             )}
           </button>
+                    {site.demo && (
+            <p className="text-center text-xs text-cream/40">
+              Демо-версія: замовлення нікуди не надсилається.
+            </p>
+          )}
         </form>
 
         <aside className="glass rounded-3xl p-6 sm:p-8 lg:sticky lg:top-28">

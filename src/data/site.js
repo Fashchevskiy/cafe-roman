@@ -11,6 +11,7 @@ export const site = {
   timezone: 'Europe/Kyiv',
   hours: { open: 8, close: 21 },
   instagram: 'https://instagram.com/',
+  demo: true,
 }
 
 export const formatHours = ({ open, close }) =>

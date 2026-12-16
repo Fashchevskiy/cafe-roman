@@ -18,7 +18,7 @@ export function useSeo({ title, description, path = '/', noindex = false }) {
 
     document.title = full
     setMeta('name', 'description', description)
-    setMeta('name', 'robots', noindex ? 'noindex, nofollow' : 'index, follow')
+    setMeta('name', 'robots', noindex || site.demo ? 'noindex, nofollow' : 'index, follow')
     setMeta('property', 'og:title', full)
     setMeta('property', 'og:description', description)
     setMeta('property', 'og:url', url)
