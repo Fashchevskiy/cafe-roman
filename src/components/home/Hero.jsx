@@ -1,7 +1,8 @@
 import { useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { motion, useScroll, useTransform } from 'motion/react'
-import { formatHours, site } from '../../data/site'
+import { site } from '../../data/site'
+import OpenStatus from '../OpenStatus.jsx'
 
 const lines = ['Свіжа кава', 'та випічка', 'з душею']
 
@@ -128,13 +129,7 @@ export default function Hero() {
               </svg>
               {site.address}
             </span>
-            <span className="flex items-center gap-2">
-              <span className="relative flex h-2 w-2">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-vine opacity-75" />
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-vine" />
-              </span>
-              Щодня {formatHours(site.hours)}
-            </span>
+              <OpenStatus />
           </div>
 
           <Link to="/menu" className="group flex items-center gap-3 font-semibold uppercase tracking-[0.18em] text-cream transition-colors hover:text-caramel">
