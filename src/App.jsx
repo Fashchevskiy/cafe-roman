@@ -12,6 +12,7 @@ export default function App() {
         <Route path="menu" element={<Menu />} />
         <Route path="about" element={<Stub title="Про нас" />} />
         <Route path="contacts" element={<Stub title="Контакти" />} />
+         <Route path="checkout" element={<Stub title="Оформлення" />} />
         <Route path="*" element={<Stub title="404" />} />
       </Route>
     </Routes>

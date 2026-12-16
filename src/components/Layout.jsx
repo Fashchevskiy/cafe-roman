@@ -3,6 +3,8 @@ import { motion } from 'motion/react'
 import Aurora from './Aurora.jsx'
 import Header from './Header.jsx'
 import Footer from './Footer.jsx'
+import CartBar from './CartBar.jsx'
+import CartDrawer from './CartDrawer.jsx'
 import { useLenis } from '../hooks/useLenis.js'
 
 export default function Layout() {
@@ -23,6 +25,9 @@ export default function Layout() {
         <Outlet />
       </motion.main>
       <Footer />
+      <div className="h-24 md:hidden" aria-hidden="true" />
+      <CartBar />
+      <CartDrawer />
     </>
   )
 }
