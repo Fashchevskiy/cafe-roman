@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кафе «Роман»</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <img class="cup" src="images/cup.svg" alt="Чашка кави">
+    <a class="logo" href="index.html">Роман</a>
+    <nav class="nav">
+      <a href="about.html">Про нас</a>
+      <a href="menu.html">Меню</a>
+      <a href="reviews.html">Відгуки</a>
+      <a href="favorites.html">Вподобане <span class="fav-count">0</span></a>
+      <a href="cart.html">Кошик <span class="badge">0</span></a>
+    </nav>
+  </header>
+
+  <main class="home" id="gallery">
+    <svg class="vine" id="vine" aria-hidden="true"></svg>
+    <figure class="frame">
+      <div class="frame-mat">
+        <p class="frame-empty">Фото 1<br><small>images/cafe.jpg</small></p>
+        <img src="images/cafe.jpg" alt="Заходьте на каву" onerror="this.remove()">
+      </div>
+      <figcaption>Заходьте на каву</figcaption>
+    </figure>
+    <figure class="frame">
+      <div class="frame-mat">
+        <p class="frame-empty">Фото 2<br><small>images/cafe2.jpg</small></p>
+        <img src="images/cafe2.jpg" alt="Тут варять із душею" onerror="this.remove()">
+      </div>
+      <figcaption>Тут варять із душею</figcaption>
+    </figure>
+    <figure class="frame">
+      <div class="frame-mat">
+        <p class="frame-empty">Фото 3<br><small>images/cafe3.jpg</small></p>
+        <img src="images/cafe3.jpg" alt="Свіже з печі" onerror="this.remove()">
+      </div>
+      <figcaption>Свіже з печі</figcaption>
+    </figure>
+    <figure class="frame">
+      <div class="frame-mat">
+        <p class="frame-empty">Фото 4<br><small>images/cafe4.jpg</small></p>
+        <img src="images/cafe4.jpg" alt="Столик біля вікна" onerror="this.remove()">
+      </div>
+      <figcaption>Столик біля вікна</figcaption>
+    </figure>
+    <figure class="frame">
+      <div class="frame-mat">
+        <p class="frame-empty">Фото 5<br><small>images/cafe5.jpg</small></p>
+        <img src="images/cafe5.jpg" alt="Для довгих розмов" onerror="this.remove()">
+      </div>
+      <figcaption>Для довгих розмов</figcaption>
+    </figure>
+    <figure class="frame">
+      <div class="frame-mat">
+        <p class="frame-empty">Фото 6<br><small>images/cafe6.jpg</small></p>
+        <img src="images/cafe6.jpg" alt="До зустрічі" onerror="this.remove()">
+      </div>
+      <figcaption>До зустрічі</figcaption>
+    </figure>
+  </main>
+
+  <script src="js/script.js"></script>
+  <script src="js/gallery.js"></script>
+</body>
+</html>
