@@ -4,12 +4,18 @@ import DishCard from '../components/DishCard.jsx'
 import DishDialog from '../components/DishDialog.jsx'
 import Reveal from '../components/Reveal.jsx'
 import { categories, menu } from '../data/menu.js'
+import { useSeo } from '../hooks/useSeo.js'
 
 const filters = ['Усе', ...categories]
 
 const countFor = (c) => (c === 'Усе' ? menu.length : menu.filter((m) => m.cat === c).length)
 
 export default function Menu() {
+      useSeo({
+    title: 'Меню',
+    description: 'Меню кафе «Роман»: кава, напої та свіжа випічка. Оберіть страву, додайте молоко чи сироп і заберіть без черги.',
+    path: '/menu',
+  })
   const [active, setActive] = useState('Усе')
   const [query, setQuery] = useState('')
   const [selected, setSelected] = useState(null)

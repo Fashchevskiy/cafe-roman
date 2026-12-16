@@ -1,11 +1,13 @@
+import { lazy } from 'react'
 import { Route, Routes } from 'react-router-dom'
 import Layout from './components/Layout.jsx'
 import Home from './pages/Home.jsx'
-import Menu from './pages/Menu.jsx'
-import Checkout from './pages/Checkout.jsx'
-import About from './pages/About.jsx'
-import Contacts from './pages/Contacts.jsx'
-import Stub from './pages/Stub.jsx'
+
+const Menu = lazy(() => import('./pages/Menu.jsx'))
+const About = lazy(() => import('./pages/About.jsx'))
+const Contacts = lazy(() => import('./pages/Contacts.jsx'))
+const Checkout = lazy(() => import('./pages/Checkout.jsx'))
+const Stub = lazy(() => import('./pages/Stub.jsx'))
 
 export default function App() {
   return (

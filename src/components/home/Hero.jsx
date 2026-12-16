@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { motion, useScroll, useTransform } from 'motion/react'
 import { site } from '../../data/site'
 import OpenStatus from '../OpenStatus.jsx'
+import { imgSrc, imgSrcSet } from '../../lib/img.js'
 
 const lines = ['Свіжа кава', 'та випічка', 'з душею']
 
@@ -26,9 +27,12 @@ export default function Hero() {
       >
         {!failed ? (
           <img
-            src="/images/cafe.jpg"
+            src={imgSrc('cafe', 1600)}
+            srcSet={imgSrcSet('cafe')}
+            sizes="(min-width: 1024px) 68vw, 100vw"
             alt="Інтер’єр кафе Роман"
             fetchPriority="high"
+            decoding="async"
             onError={() => setFailed(true)}
             className="h-full w-full object-cover"
           />
@@ -129,7 +133,7 @@ export default function Hero() {
               </svg>
               {site.address}
             </span>
-              <OpenStatus />
+            <OpenStatus />
           </div>
 
           <Link to="/menu" className="group flex items-center gap-3 font-semibold uppercase tracking-[0.18em] text-cream transition-colors hover:text-caramel">

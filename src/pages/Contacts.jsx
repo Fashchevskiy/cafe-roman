@@ -4,6 +4,7 @@ import Reveal from '../components/Reveal.jsx'
 import OpenStatus from '../components/OpenStatus.jsx'
 import { formatHours, site } from '../data/site'
 import { kyivWeekday } from '../lib/time.js'
+import { useSeo } from '../hooks/useSeo.js'
 
 const days = ['Понеділок', 'Вівторок', 'Середа', 'Четвер', 'П’ятниця', 'Субота', 'Неділя']
 
@@ -59,6 +60,11 @@ function Row({ icon, label, href, external, children }) {
 }
 
 export default function Contacts() {
+      useSeo({
+    title: 'Контакти',
+    description: 'Адреса, телефон і години роботи кафе «Роман». Карта та маршрут.',
+    path: '/contacts',
+  })
   const [today] = useState(kyivWeekday)
   const encoded = encodeURIComponent(site.address)
   const mapSrc = `https://www.google.com/maps?q=${encoded}&output=embed`

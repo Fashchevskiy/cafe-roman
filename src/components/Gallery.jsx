@@ -4,6 +4,7 @@ import Reveal from './Reveal.jsx'
 import Frame from './Frame.jsx'
 import SectionTitle from './SectionTitle.jsx'
 import { gallery } from '../data/gallery.js'
+import { imgSrc } from '../lib/img.js'
 
 const ratios = ['aspect-[4/5]', 'aspect-square', 'aspect-square', 'aspect-[4/5]', 'aspect-[4/5]', 'aspect-square']
 
@@ -83,7 +84,7 @@ function Lightbox({ index, onClose, onStep }) {
         className="max-w-5xl"
       >
         <img
-          src={item.src}
+          src={imgSrc(item.name, 1600)}
           alt={item.caption}
           onError={(e) => {
             e.currentTarget.style.display = 'none'
@@ -109,14 +110,14 @@ export default function Gallery() {
 
       <div className="mt-14 columns-2 gap-5 lg:columns-3">
         {gallery.map((g, i) => (
-          <Reveal key={g.src} delay={(i % 3) * 0.08} className="mb-8 break-inside-avoid">
+          <Reveal key={g.name} delay={(i % 3) * 0.08} className="mb-8 break-inside-avoid">
             <button
               type="button"
               onClick={() => setIndex(i)}
               aria-label={`Відкрити фото: ${g.caption}`}
               className="block w-full text-left"
             >
-              <Frame src={g.src} alt={g.caption} ratio={ratios[i % ratios.length]} />
+              <Frame name={g.name} alt={g.caption} ratio={ratios[i % ratios.length]} />
               <p className="mt-4 text-center text-xs font-semibold uppercase tracking-[0.25em] text-cream/60">
                 {g.caption}
               </p>

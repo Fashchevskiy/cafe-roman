@@ -6,6 +6,7 @@ import { formatPrice } from '../data/menu.js'
 import { site } from '../data/site'
 import { formatPhone, isValidPhone } from '../lib/phone.js'
 import { getPickupSlots } from '../lib/time.js'
+import { useSeo } from '../hooks/useSeo.js'
 
 const payments = [
   { id: 'cash', title: 'На місці', text: 'Карткою або готівкою під час отримання' },
@@ -122,6 +123,12 @@ function Success({ order }) {
 }
 
 export default function Checkout() {
+      useSeo({
+    title: 'Оформлення замовлення',
+    description: 'Оформлення замовлення в кафе «Роман».',
+    path: '/checkout',
+    noindex: true,
+  })
   const { lines, total, clear } = useCart()
   const pickup = useMemo(() => getPickupSlots(), [])
   const [form, setForm] = useState({

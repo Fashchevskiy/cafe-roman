@@ -8,6 +8,7 @@ import CountUp from '../components/CountUp.jsx'
 import SectionTitle from '../components/SectionTitle.jsx'
 import { menu } from '../data/menu.js'
 import { site } from '../data/site'
+import { useSeo } from '../hooks/useSeo.js'
 
 const stats = [
   { value: menu.length, label: 'позицій у меню' },
@@ -22,6 +23,12 @@ const values = [
 ]
 
 export default function About() {
+  useSeo({
+    title: 'Про нас',
+    description: 'Історія кафе «Роман»: місце, де кава не поспішає, а випічка щодня свіжа. Галерея та відгуки гостей.',
+    path: '/about',
+  })
+
   return (
     <>
       <section className="mx-auto max-w-7xl px-6 pb-10 pt-40">
@@ -53,7 +60,12 @@ export default function About() {
 
       <section className="mx-auto grid max-w-7xl items-center gap-16 px-6 py-20 lg:grid-cols-2">
         <Reveal>
-          <Frame src="/images/cafe2.jpg" alt="Тут варять із душею" className="mx-auto max-w-md -rotate-2" />
+          <Frame
+            name="cafe2"
+            alt="Тут варять із душею"
+            sizes="(min-width: 1024px) 28rem, 90vw"
+            className="mx-auto max-w-md -rotate-2"
+          />
         </Reveal>
 
         <Reveal delay={0.1}>

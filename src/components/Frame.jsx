@@ -1,6 +1,13 @@
 import { useState } from 'react'
+import { imgSrc, imgSrcSet } from '../lib/img.js'
 
-export default function Frame({ src, alt, className = '', ratio = 'aspect-[4/5]' }) {
+export default function Frame({
+  name,
+  alt,
+  className = '',
+  ratio = 'aspect-[4/5]',
+  sizes = '(min-width: 1024px) 33vw, 50vw',
+}) {
   const [broken, setBroken] = useState(false)
 
   return (
@@ -11,9 +18,12 @@ export default function Frame({ src, alt, className = '', ratio = 'aspect-[4/5]'
       <div className={`relative overflow-hidden bg-roast ${ratio}`}>
         {!broken ? (
           <img
-            src={src}
+            src={imgSrc(name, 960)}
+            srcSet={imgSrcSet(name)}
+            sizes={sizes}
             alt={alt}
             loading="lazy"
+            decoding="async"
             onError={() => setBroken(true)}
             className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
           />
