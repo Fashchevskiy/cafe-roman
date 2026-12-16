@@ -16,3 +16,21 @@ export const menu = [
 ]
 
 export const formatPrice = (n) => `${n} ₴`
+
+export const extras = {
+  'Кава': [
+    { id: 'plant-milk', name: 'Рослинне молоко', price: 20 },
+    { id: 'vanilla-syrup', name: 'Ванільний сироп', price: 15 },
+    { id: 'double-shot', name: 'Подвійний шот', price: 20 },
+  ],
+  'Напої': [
+    { id: 'honey', name: 'Мед', price: 15 },
+    { id: 'lemon', name: 'Лимон', price: 5 },
+    { id: 'ginger', name: 'Імбир', price: 10 },
+  ],
+  'Десерти': [
+    { id: 'ice-cream', name: 'Кулька морозива', price: 35 },
+    { id: 'choc-topping', name: 'Шоколадний топінг', price: 15 },
+    { id: 'berries', name: 'Свіжі ягоди', price: 30 },
+  ],
+}

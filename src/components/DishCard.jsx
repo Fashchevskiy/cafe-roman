@@ -4,7 +4,7 @@ import DishArt from './DishArt.jsx'
 import { useCart } from '../context/CartContext.jsx'
 import { formatPrice } from '../data/menu.js'
 
-export default function DishCard({ item }) {
+export default function DishCard({ item, onOpen }) {
   const { add } = useCart()
   const [added, setAdded] = useState(false)
   const [info, setInfo] = useState(false)
@@ -39,7 +39,12 @@ export default function DishCard({ item }) {
         i
       </button>
 
-      <DishArt item={item} className="mx-auto mt-4 aspect-square w-[82%]" />
+            <div
+        onClick={onOpen ? () => onOpen(item) : undefined}
+        className={`mx-auto mt-4 w-[82%] ${onOpen ? 'cursor-pointer' : ''}`}
+      >
+        <DishArt item={item} className="aspect-square w-full" />
+      </div>
 
       <div
         className={`pointer-events-none absolute inset-x-3 top-[16%] z-10 rounded-xl bg-ink/75 p-4 text-xs leading-relaxed text-cream/85 backdrop-blur-md transition-all duration-500 sm:text-[13px] ${

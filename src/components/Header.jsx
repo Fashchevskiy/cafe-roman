@@ -21,7 +21,7 @@ export default function Header() {
   useMotionValueEvent(scrollY, 'change', (y) => {
     const prev = scrollY.getPrevious() ?? 0
     setScrolled(y > 24)
-    setHidden(y > prev && y > 200 && !open)
+        setHidden(y > prev && y > 200 && !open && pathname !== '/menu')
   })
 
   useEffect(() => {
